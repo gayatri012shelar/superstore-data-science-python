@@ -1,0 +1,2 @@
+antecedents,consequents,support,confidence,lift
+"frozenset({'Paper', 'Phones'})",frozenset({'Binders'}),0.010780594929127571,0.3085714285714286,1.1744941380807645
